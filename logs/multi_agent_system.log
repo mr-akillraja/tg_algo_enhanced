@@ -1,0 +1,417 @@
+2026-06-08 21:48:29,795 [INFO] risk — [Risk] Cleared today's journal rows and reset risk state
+2026-06-08 21:48:29,795 [INFO] asset_selector — [AssetSelector] Loaded win rates for 0 assets
+2026-06-08 21:48:29,796 [INFO] agent2_rl — Q-table loaded from models/rl_qtable.json | states=296 | ε=0.020
+2026-06-08 21:48:29,796 [INFO] multi_agent_orchestrator — ======================================================================
+2026-06-08 21:48:29,796 [INFO] multi_agent_orchestrator —   Multi-Agent OlympTrade System  |  v4.2
+2026-06-08 21:48:29,796 [INFO] multi_agent_orchestrator —   Asset: EUR/USD OTC | Mode: ftt | $200/trade
+2026-06-08 21:48:29,796 [INFO] multi_agent_orchestrator —   Daily limit: $2000 | Mode: continuous (no session gates)
+2026-06-08 21:48:29,796 [INFO] multi_agent_orchestrator —   Strategy: EMA(9/21) crossover + Aroon(25) confluence
+2026-06-08 21:48:29,796 [INFO] multi_agent_orchestrator —   Min confluences: 5/9 | Min confidence: 60%
+2026-06-08 21:48:29,796 [INFO] multi_agent_orchestrator — ======================================================================
+2026-06-08 21:48:29,797 [INFO] agent2_rl — [RL] Replayed 0 trades | historic win-rate=0%
+2026-06-08 21:48:29,798 [INFO] multi_agent_orchestrator — [Setup] Q-table backed up
+2026-06-08 21:48:31,021 [INFO] browser — Loaded saved browser session
+2026-06-08 21:48:36,187 [INFO] browser — Logging in to Olymptrade...
+2026-06-08 21:49:12,482 [INFO] browser — MANUAL SIGN-IN if required — waiting up to 180s
+2026-06-08 21:49:12,487 [INFO] browser — Login detected! URL=https://olymptrade.com/platform
+2026-06-08 21:49:16,607 [INFO] agent3_supervisor — [Supervisor] Current asset EUR/USD OTC payout=85%
+2026-06-08 21:49:24,763 [INFO] asset_selector — [AssetSelector] Rotating among top assets: ['EUR/USD OTC', 'EUR/USD', 'NZD/USD OTC'] -> EUR/USD OTC
+2026-06-08 21:49:24,763 [INFO] asset_selector — [AssetSelector] Best asset: EUR/USD OTC (score=61.00%) | History=0.15 Mom=0.15 Trend=0.12 Vol=0.04 Pos=0.15 Count=0.00
+2026-06-08 21:49:24,763 [INFO] agent3_supervisor — [Supervisor] Selector proposed EUR/USD OTC score=61.00% | History=0.15 Mom=0.15 Trend=0.12 Vol=0.04 Pos=0.15 Count=0.00
+2026-06-08 21:49:24,766 [INFO] agent3_supervisor — [Supervisor] Selector payload info: current_payout=85% selected_payout=85% current_score=9.06%
+2026-06-08 21:49:24,766 [INFO] agent3_supervisor — [Supervisor] Selector prefers EUR/USD OTC over EUR/USD OTC
+2026-06-08 21:49:33,378 [INFO] agent3_supervisor — [Supervisor] Found stronger asset NZD/USD OTC score=0.783 payout=85%
+2026-06-08 21:49:41,826 [INFO] agent3_supervisor — [Supervisor] Switching to best asset NZD/USD OTC | score=0.783
+2026-06-08 21:49:41,827 [INFO] browser — [Browser] Switching to asset: NZDUSD-OTC
+2026-06-08 21:49:44,847 [INFO] browser — [Browser] ✓ Asset NZDUSD-OTC selected via text match
+2026-06-08 21:49:44,847 [INFO] multi_agent_orchestrator — Active asset: NZDUSD-OTC
+2026-06-08 21:49:44,847 [INFO] browser — [Browser] Switching to asset: NZDUSD-OTC
+2026-06-08 21:49:45,699 [WARNING] browser — [Browser] Asset search input not found
+2026-06-08 21:49:47,184 [INFO] browser — [Browser] ✓ Asset NZDUSD-OTC selected via text match
+2026-06-08 21:49:47,191 [WARNING] multi_agent_orchestrator — [Setup] Indicator panel: cannot import name 'apply_all_indicators' from 'bot.chart_indicators' (/home/akill-sud/Documents/projects/algo-olymp/tg_algo-main (2)/bot/chart_indicators.py)
+2026-06-08 21:49:47,192 [INFO] multi_agent_orchestrator — [Setup] Fetching M1 history (60 candles, no noise)...
+2026-06-08 21:49:47,653 [INFO] agent1_mtf — [Agent1] Seeded builders from 30 M1 candles (last 30) with 25% noise.
+2026-06-08 21:49:47,653 [INFO] multi_agent_orchestrator — [Setup] Seeded with 60 M1 candles
+2026-06-08 21:49:47,653 [INFO] multi_agent_orchestrator — Setup complete.
+2026-06-08 21:49:47,653 [INFO] multi_agent_orchestrator — ======================================================================
+2026-06-08 21:49:47,653 [INFO] multi_agent_orchestrator — Polling every 1.0s | Decisions every 5.0s
+2026-06-08 21:49:48,006 [INFO] agent1_mtf — [Agent1] BUY 2/3 active TFs | raw=55.34% sr=+0.00% floor=45.00% → conf=55.34% | bias=neutral
+2026-06-08 21:49:48,006 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 55.34%
+2026-06-08 21:49:48,006 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:49:48,006 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30BL|60NL
+2026-06-08 21:49:48,006 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for BUY)
+2026-06-08 21:49:48,015 [INFO] multi_agent_orchestrator — [Regime] BULL_TREND | RSI=50.4 | MACD=-0.000021 | ATR=0.000058
+2026-06-08 21:49:48,015 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in bull trend — ideal
+2026-06-08 21:49:48,018 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:49:48,018 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:49:52,663 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:49:52,663 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:49:52,663 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:49:52,663 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:49:52,663 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:49:52,663 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.066856 | ATR=0.059943
+2026-06-08 21:49:52,664 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:49:52,664 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:49:52,666 [INFO] multi_agent_orchestrator — [Consensus] BUY@100% (2B/0S/0H) | Trend=UP@100% | Downtrend=0%
+2026-06-08 21:49:52,666 [INFO] multi_agent_orchestrator — [ChartAnalyzer] BUY@85.0% Conf=5B/4S | EMA9/21=0.74956/0.65811🔀BullX | Aroon↑100/↓12🔀BullX | RSI=99.9 MACD=▼0.00000 Stoch=91.7/91.7 CCI=667 Pattern=BULLISH_ENGULFING(BUY) Vol=OK BB=NML
+2026-06-08 21:49:52,667 [INFO] multi_agent_orchestrator — [Confluence] 5BUY / 4SELL out of 9
+2026-06-08 21:49:52,667 [INFO] multi_agent_orchestrator — [Fusion] BUY @ 44.92% | regime_adj=-5.0%
+2026-06-08 21:49:52,667 [INFO] multi_agent_orchestrator — [PrevCandles] up=0.50 dn=0.25 mom=0.9998
+2026-06-08 21:49:52,667 [INFO] multi_agent_orchestrator — [PatternAlign] BULLISH_ENGULFING +5.1%
+2026-06-08 21:49:52,667 [INFO] multi_agent_orchestrator — [Gate] 54.02% < 60% — skip
+2026-06-08 21:49:57,667 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:49:57,667 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:49:57,667 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:49:57,667 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:49:57,667 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:49:57,667 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.066858 | ATR=0.059943
+2026-06-08 21:49:57,667 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:49:57,667 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:49:57,669 [INFO] multi_agent_orchestrator — [Consensus] BUY@100% (2B/0S/0H) | Trend=UP@100% | Downtrend=0%
+2026-06-08 21:49:57,669 [INFO] multi_agent_orchestrator — [ChartAnalyzer] BUY@85.0% Conf=5B/4S | EMA9/21=0.74957/0.65811🔀BullX | Aroon↑100/↓12🔀BullX | RSI=99.9 MACD=▼0.00000 Stoch=91.7/91.7 CCI=667 Pattern=BULLISH_ENGULFING(BUY) Vol=OK BB=NML
+2026-06-08 21:49:57,669 [INFO] multi_agent_orchestrator — [Confluence] 5BUY / 4SELL out of 9
+2026-06-08 21:49:57,669 [INFO] multi_agent_orchestrator — [Fusion] BUY @ 44.92% | regime_adj=-5.0%
+2026-06-08 21:49:57,669 [INFO] multi_agent_orchestrator — [PrevCandles] up=0.50 dn=0.25 mom=0.9999
+2026-06-08 21:49:57,669 [INFO] multi_agent_orchestrator — [PatternAlign] BULLISH_ENGULFING +5.1%
+2026-06-08 21:49:57,669 [INFO] multi_agent_orchestrator — [Gate] 54.02% < 60% — skip
+2026-06-08 21:50:02,671 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:02,671 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:02,672 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:02,672 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:02,672 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:02,672 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118497 | ATR=0.059940
+2026-06-08 21:50:02,672 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:02,672 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:02,675 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:02,675 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:07,676 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:07,676 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:07,676 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:07,676 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:07,676 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:07,677 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=100.0 | MACD=0.118496 | ATR=0.059943
+2026-06-08 21:50:07,677 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:07,677 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:07,678 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:07,678 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:12,681 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:12,681 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:12,681 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:12,681 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:12,681 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:12,682 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118495 | ATR=0.059943
+2026-06-08 21:50:12,682 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:12,682 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:12,684 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:12,684 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:17,658 [INFO] agent2_rl — [RL] Replayed 0 trades | historic win-rate=0%
+2026-06-08 21:50:17,660 [INFO] multi_agent_orchestrator — [DailyTrain] RL replayed and Q-table saved
+2026-06-08 21:50:17,686 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:17,686 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:17,686 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:17,686 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:17,686 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:17,686 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=100.0 | MACD=0.118496 | ATR=0.059943
+2026-06-08 21:50:17,686 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:17,687 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:17,689 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:17,689 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:22,690 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:22,690 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:22,690 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:22,690 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:22,690 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:22,691 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118495 | ATR=0.059944
+2026-06-08 21:50:22,691 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:22,691 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:22,693 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:22,693 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:27,696 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:27,696 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:27,696 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:27,696 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:27,696 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:27,697 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118493 | ATR=0.059945
+2026-06-08 21:50:27,697 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:27,697 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:27,699 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:27,699 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:32,699 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:32,699 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:32,699 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:32,699 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:32,699 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:32,700 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118492 | ATR=0.059946
+2026-06-08 21:50:32,700 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:32,700 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:32,702 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:32,702 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:37,707 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:37,707 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:37,707 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:37,707 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:37,707 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:37,707 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118491 | ATR=0.059948
+2026-06-08 21:50:37,707 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:37,707 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:37,709 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:37,709 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:42,710 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:42,711 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:42,711 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:42,711 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:42,711 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:42,711 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118491 | ATR=0.059948
+2026-06-08 21:50:42,712 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:42,712 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:42,714 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:42,714 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:47,716 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:47,716 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:47,716 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:47,716 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:47,716 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:47,716 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118490 | ATR=0.059948
+2026-06-08 21:50:47,716 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:47,716 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:47,718 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:47,718 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:52,723 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:52,723 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:52,723 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:52,723 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:52,723 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:52,723 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118491 | ATR=0.059948
+2026-06-08 21:50:52,723 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:52,723 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:52,725 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:52,725 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:50:57,730 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:50:57,730 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:50:57,730 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:50:57,730 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:50:57,730 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:50:57,730 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.118491 | ATR=0.059948
+2026-06-08 21:50:57,731 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:50:57,731 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:50:57,733 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:50:57,733 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:02,735 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:02,735 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:02,735 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:02,735 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:02,735 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:02,736 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=100.0 | MACD=0.157594 | ATR=0.059950
+2026-06-08 21:51:02,736 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:02,737 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:02,737 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:07,738 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:07,738 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:07,738 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:07,738 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:07,738 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:07,739 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157593 | ATR=0.059955
+2026-06-08 21:51:07,739 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:07,741 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:07,741 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:12,744 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:12,744 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:12,744 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:12,744 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:12,744 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:12,745 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157598 | ATR=0.059956
+2026-06-08 21:51:12,745 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:12,746 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:12,746 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:17,750 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:51:17,750 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:51:17,751 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:17,751 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:51:17,751 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:51:17,751 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157602 | ATR=0.059960
+2026-06-08 21:51:17,751 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:51:17,751 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:17,753 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:17,753 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:22,757 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:51:22,757 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:51:22,757 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:22,757 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:51:22,757 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:51:22,757 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157602 | ATR=0.059960
+2026-06-08 21:51:22,757 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:51:22,758 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:22,759 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:22,759 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:27,762 [INFO] agent1_mtf — [Agent1] SELL 2/3 active TFs | raw=83.48% sr=+0.00% floor=45.00% → conf=83.48% | bias=neutral
+2026-06-08 21:51:27,762 [INFO] multi_agent_orchestrator — [Agent1] SELL @ 83.48%
+2026-06-08 21:51:27,762 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:27,762 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30SL|60SL
+2026-06-08 21:51:27,762 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=66.7% (votes for SELL)
+2026-06-08 21:51:27,762 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157602 | ATR=0.059960
+2026-06-08 21:51:27,763 [INFO] multi_agent_orchestrator — [RegimeFlip] SELL→BUY (regime=HIGH_VOL_UP)
+2026-06-08 21:51:27,763 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:27,764 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:27,765 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:32,766 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:32,766 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:32,766 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:32,766 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:32,767 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:32,767 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157606 | ATR=0.059963
+2026-06-08 21:51:32,767 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:32,769 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:32,769 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:37,772 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:37,772 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:37,772 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:37,772 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:37,772 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:37,773 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157607 | ATR=0.059964
+2026-06-08 21:51:37,773 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:37,775 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:37,776 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:42,777 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:42,777 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:42,777 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:42,777 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:42,777 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:42,778 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157603 | ATR=0.059965
+2026-06-08 21:51:42,778 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:42,780 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:42,780 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:47,783 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:47,783 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:47,783 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:47,783 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:47,783 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:47,783 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157607 | ATR=0.059965
+2026-06-08 21:51:47,784 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:47,785 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:47,786 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:52,788 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:52,788 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:52,788 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:52,788 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:52,788 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:52,788 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157607 | ATR=0.059965
+2026-06-08 21:51:52,788 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:52,790 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:52,791 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:51:57,793 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:51:57,793 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:51:57,793 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:51:57,793 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:51:57,793 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:51:57,794 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.157606 | ATR=0.059968
+2026-06-08 21:51:57,794 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:51:57,796 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:51:57,796 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:02,797 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:02,797 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:02,797 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:02,797 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:02,797 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:02,797 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186453 | ATR=0.059966
+2026-06-08 21:52:02,798 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:02,799 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:02,800 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:07,802 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:07,802 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:07,802 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:07,802 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:07,802 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:07,802 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186457 | ATR=0.059969
+2026-06-08 21:52:07,802 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:07,804 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:07,804 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:12,807 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:12,807 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:12,807 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:12,807 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:12,807 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:12,808 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186460 | ATR=0.059972
+2026-06-08 21:52:12,808 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:12,810 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:12,810 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:17,812 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:17,813 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:17,813 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:17,813 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:17,813 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:17,813 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186457 | ATR=0.059972
+2026-06-08 21:52:17,813 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:17,815 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:17,815 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:22,816 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:22,816 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:22,817 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:22,817 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:22,817 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:22,817 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186457 | ATR=0.059972
+2026-06-08 21:52:22,817 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:22,819 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:22,819 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:27,824 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:27,824 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:27,824 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:27,824 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:27,824 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:27,825 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186457 | ATR=0.059972
+2026-06-08 21:52:27,825 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:27,827 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:27,827 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:32,828 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:32,828 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:32,828 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:32,828 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:32,828 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:32,829 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186457 | ATR=0.059972
+2026-06-08 21:52:32,829 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:32,832 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:32,832 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:37,833 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:37,833 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:37,833 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:37,833 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:37,833 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:37,834 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186457 | ATR=0.059972
+2026-06-08 21:52:37,834 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:37,836 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:37,836 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:42,839 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:42,839 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:42,839 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:42,839 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:42,839 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:42,839 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186455 | ATR=0.119853
+2026-06-08 21:52:42,839 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:42,841 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:42,841 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:47,845 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:47,845 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:47,845 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:47,845 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:47,845 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:47,846 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186455 | ATR=0.119853
+2026-06-08 21:52:47,846 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:47,848 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:47,848 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:52,850 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:52,850 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:52,850 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:52,850 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:52,850 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:52,850 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186455 | ATR=0.119853
+2026-06-08 21:52:52,851 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:52,853 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:52,853 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
+2026-06-08 21:52:57,855 [INFO] agent1_mtf — [Agent1] BUY 1/3 active TFs | raw=110.68% sr=+0.00% floor=40.00% → conf=97.00% | bias=neutral
+2026-06-08 21:52:57,855 [INFO] multi_agent_orchestrator — [Agent1] BUY @ 97.00%
+2026-06-08 21:52:57,855 [INFO] multi_agent_orchestrator — [TradeCapacity] 20 trades left | loss budget=$2000 (~10 trades)
+2026-06-08 21:52:57,855 [INFO] multi_agent_orchestrator — [Agent2] Observer mode | state=5NL|15NL|30NL|60SL
+2026-06-08 21:52:57,855 [INFO] multi_agent_orchestrator — [StateQuality] Consensus=33.3% (votes for BUY)
+2026-06-08 21:52:57,856 [INFO] multi_agent_orchestrator — [Regime] HIGH_VOL_UP | RSI=99.9 | MACD=0.186450 | ATR=0.119853
+2026-06-08 21:52:57,856 [INFO] multi_agent_orchestrator — [RegimeValidation] BUY in high-vol uptrend — allowed
+2026-06-08 21:52:57,858 [INFO] multi_agent_orchestrator — [Consensus] HOLD@100% (0B/0S/2H) | Trend=SIDEWAYS@0% | Downtrend=0%
+2026-06-08 21:52:57,858 [INFO] multi_agent_orchestrator — [MultiTFTrend] No clear directional consensus — wait for trend
